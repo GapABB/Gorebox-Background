@@ -1,0 +1,10 @@
+{
+  "name": "GoreBox Background",
+  "description": "GoreBox Background - меняет фон в ГЛ меню.",
+  "mainScript": "main.lua",
+  "version": "1.0.0",
+  "active": true,
+  "unloadOnError": true,
+  "safeMode": false,
+  "isPlugin": false
+}
